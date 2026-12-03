@@ -18,7 +18,13 @@
 #home .tile span:not(.tileicon){line-height:1.5}
 
 .exercise.variant{grid-template-columns:minmax(0,1fr) 100px 82px 100px}.reps-wrap .num{padding-right:40px}@media(max-width:600px){.exercise.variant{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.exercise.variant .exname{grid-column:1/-1}.reps-wrap .num{padding-right:35px}}
-.back{background:var(--soft);color:var(--accent);font-weight:800;padding:10px 16px;border-radius:11px;margin-bottom:16px;font-size:15px}.cardio-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 0}.cardio-row .exname{grid-column:1/-1}.daily-note{background:#eef4ff;color:#34568a;padding:9px 12px;border-radius:9px;margin:8px 0;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}</style>
+.back{background:var(--soft);color:var(--accent);font-weight:800;padding:10px 16px;border-radius:11px;margin-bottom:16px;font-size:15px}.cardio-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 0}.cardio-row .exname{grid-column:1/-1}.daily-note{background:#eef4ff;color:#34568a;padding:9px 12px;border-radius:9px;margin:8px 0;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+/* Keep the workout date control inside the same column on desktop and mobile. */
+#workout .field:has(> #trainingDate){min-width:0}
+#trainingDate{display:block;inline-size:100%;max-inline-size:100%;margin:0 auto;min-block-size:46px;text-align:center}
+#trainingDate::-webkit-date-and-time-value{margin:0;text-align:center}
+#trainingDate::-webkit-datetime-edit{flex:1;text-align:center}
+</style>
 </head>
 <body><main class="shell">
 <header class="top hide" id="pageHeader"><div><div class="brand">LIFT LOG / 训练手账</div><h1 id="title">我的训练空间</h1><div class="sub" id="subtitle">持续记录，看见每一次进步。</div></div><div class="datepill" id="todayBadge"></div></header>
